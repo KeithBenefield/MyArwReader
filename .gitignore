@@ -1,0 +1,12 @@
+# Build artifacts
+build/
+dist/
+*.egg-info/
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Sample raw photos
+*.ARW
+*.arw
